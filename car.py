@@ -11,7 +11,10 @@ def main():
 
     parking_lot = [car1, car2, car3]
 
-    ## Write a program to sum the mpg of each car.
+    total = 0
+    for car in parking_lot:
+        total += car.mpg
+    print(total)
 
 if __name__ == '__main__':
     main()
